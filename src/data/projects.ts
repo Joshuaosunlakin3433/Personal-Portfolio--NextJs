@@ -63,7 +63,7 @@ export const projects: Project[] = [
     featured: true,
     status: "live",
     description:
-      "GilRevv anonymously connects people with someone who has lived through what they're going through, from hard seasons to everyday changes. v1 is live, and I'm now building tools that help mental health organisations reach people more efficiently through GilRevv.",
+      "My startup. GilRevv anonymously connects people with someone who has lived through what they're going through, from hard seasons to everyday changes.",
     results: [
       { title: "Anonymous matching with people who share the same lived experience" },
       { title: "v1 shipped and live in production at gilrevv.com" },

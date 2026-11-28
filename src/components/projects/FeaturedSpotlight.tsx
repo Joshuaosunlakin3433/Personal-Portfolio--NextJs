@@ -11,8 +11,14 @@ export const FeaturedSpotlight = ({ project }: { project: Project }) => {
     : "";
 
   return (
-    <Card className="group p-6 md:p-10 lg:p-12">
-      <div className="grid gap-8 lg:grid-cols-[1fr_1.15fr] lg:items-center lg:gap-12">
+    <Card className="group p-6 md:p-10">
+      {/* soft glow behind the screenshot */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute -right-24 top-1/2 -z-10 size-[28rem] -translate-y-1/2 rounded-full bg-teal-400/10 blur-3xl"
+      />
+
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] lg:items-center">
         <div>
           <div className="flex flex-wrap items-center gap-2">
             <span className="rounded-full bg-gradient-to-r from-teal-300 to-cyan-400 px-3 py-1 text-xs font-bold uppercase tracking-widest text-gray-950">
@@ -27,16 +33,13 @@ export const FeaturedSpotlight = ({ project }: { project: Project }) => {
                 Live
               </span>
             )}
-            <span className="text-xs uppercase tracking-widest text-white/40">
-              {project.year} · My startup
-            </span>
           </div>
 
           <h3 className="mt-5 font-calistoga text-4xl md:text-5xl">
             {project.title}
           </h3>
           {project.description && (
-            <p className="mt-4 text-white/60 md:text-lg">
+            <p className="mt-4 leading-relaxed text-white/60">
               {project.description}
             </p>
           )}
@@ -45,17 +48,19 @@ export const FeaturedSpotlight = ({ project }: { project: Project }) => {
             {project.results.map((r) => (
               <li
                 key={r.title}
-                className="flex items-start gap-2 text-sm text-white/60 md:text-base"
+                className="flex items-start gap-2 text-sm text-white/60"
               >
-                <CheckCircleIcon className="mt-0.5 size-5 shrink-0" />
+                <CheckCircleIcon className="mt-px size-5 shrink-0" />
                 <span>{r.title}</span>
               </li>
             ))}
           </ul>
 
-          <div className="mt-6">
-            <TechChips tech={project.tech} />
-          </div>
+          {project.tech?.length ? (
+            <div className="mt-6">
+              <TechChips tech={project.tech} />
+            </div>
+          ) : null}
 
           <ProjectLinkButton
             link={project.link}
@@ -67,9 +72,11 @@ export const FeaturedSpotlight = ({ project }: { project: Project }) => {
         <ProjectImage
           image={project.image}
           alt={project.title}
+          browser
+          natural
+          url={hostname}
           priority
           sizes="(min-width: 1024px) 55vw, 100vw"
-          className="shadow-2xl shadow-teal-500/10"
         />
       </div>
     </Card>

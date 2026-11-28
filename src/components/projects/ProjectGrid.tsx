@@ -23,11 +23,11 @@ const CompactCard = ({ project }: { project: Project }) => {
       <ProjectImage
         image={project.image}
         alt={project.title}
-        className="w-32 shrink-0 rounded-lg md:w-full md:rounded-xl"
+        className="w-24 shrink-0 rounded-lg sm:w-32 md:w-full md:rounded-xl"
       />
-      <div className="flex min-w-0 flex-1 items-center justify-between gap-3 md:mt-4 md:items-start">
+      <div className="flex min-w-0 flex-1 items-center justify-between gap-2 sm:gap-3 md:mt-4 md:items-start">
         <div className="min-w-0">
-          <p className="line-clamp-2 text-sm font-semibold md:truncate md:text-base">
+          <p className="line-clamp-2 text-[13px] font-semibold sm:text-sm md:truncate md:text-base">
             {project.title}
           </p>
           <p className="mt-1 text-[10px] uppercase tracking-widest text-white/40 md:text-xs">
@@ -35,7 +35,7 @@ const CompactCard = ({ project }: { project: Project }) => {
           </p>
         </div>
         {project.link ? (
-          <span className="inline-flex size-9 shrink-0 items-center justify-center rounded-full border border-white/15 transition-all duration-300 group-hover:border-transparent group-hover:bg-white group-hover:text-gray-950">
+          <span className="inline-flex size-8 sm:size-9 shrink-0 items-center justify-center rounded-full border border-white/15 transition-all duration-300 group-hover:border-transparent group-hover:bg-white group-hover:text-gray-950">
             <ArrowUpRightIcon className="size-4" />
           </span>
         ) : (
@@ -100,7 +100,7 @@ export const ProjectGrid = () => {
                 setFilter(f);
                 setShowAll(false);
               }}
-              className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-3 py-1.5 text-sm font-semibold md:px-4 md:py-2 transition-colors duration-300 ${
+              className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-3 py-1.5 text-xs font-semibold sm:text-sm md:px-4 md:py-2 transition-colors duration-300 ${
                 active
                   ? "border-transparent bg-white text-gray-950"
                   : "border-white/15 text-white/70 hover:bg-white/10 hover:text-white"
@@ -121,7 +121,7 @@ export const ProjectGrid = () => {
 
       <motion.ul
         layout
-        className="mt-8 grid gap-3 md:grid-cols-2 md:gap-6 lg:grid-cols-3"
+        className="mt-8 grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-6 lg:grid-cols-3"
       >
         <AnimatePresence mode="popLayout" initial={false}>
           {visible.map((project) => (

@@ -35,11 +35,11 @@ export const FeaturedSpotlight = ({ project }: { project: Project }) => {
             )}
           </div>
 
-          <h3 className="mt-5 font-calistoga text-4xl md:text-5xl">
+          <h3 className="mt-5 font-calistoga text-3xl sm:text-4xl md:text-5xl">
             {project.title}
           </h3>
           {project.description && (
-            <p className="mt-4 leading-relaxed text-white/60">
+            <p className="mt-4 text-sm leading-relaxed text-white/60 sm:text-base">
               {project.description}
             </p>
           )}

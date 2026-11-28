@@ -11,7 +11,9 @@ const SubHeading = ({ title, subtitle }: { title: string; subtitle: string }) =>
     <p className="font-semibold uppercase tracking-widest bg-gradient-to-r from-teal-300 to-cyan-400 bg-clip-text text-transparent">
       {title}
     </p>
-    <p className="mx-auto mt-3 max-w-2xl font-sans text-white/60">{subtitle}</p>
+    <p className="mx-auto mt-3 max-w-2xl font-sans text-sm text-white/60 sm:text-base">
+      {subtitle}
+    </p>
   </div>
 );
 

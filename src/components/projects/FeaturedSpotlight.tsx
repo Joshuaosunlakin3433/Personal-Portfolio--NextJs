@@ -11,15 +11,15 @@ export const FeaturedSpotlight = ({ project }: { project: Project }) => {
     : "";
 
   return (
-    <Card className="group p-6 md:p-10">
+    <Card className="group p-4 md:p-10">
       {/* soft glow behind the screenshot */}
       <div
         aria-hidden
         className="pointer-events-none absolute -right-24 top-1/2 -z-10 size-[28rem] -translate-y-1/2 rounded-full bg-teal-400/10 blur-3xl"
       />
 
-      <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] lg:items-center">
-        <div>
+      <div className="grid gap-6 md:gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)] lg:items-center">
+        <div className="px-2 pb-2 md:p-0">
           <div className="flex flex-wrap items-center gap-2">
             <span className="rounded-full bg-gradient-to-r from-teal-300 to-cyan-400 px-3 py-1 text-xs font-bold uppercase tracking-widest text-gray-950">
               {project.company}
@@ -76,7 +76,8 @@ export const FeaturedSpotlight = ({ project }: { project: Project }) => {
           natural
           url={hostname}
           priority
-          sizes="(min-width: 1024px) 55vw, 100vw"
+          sizes="(min-width: 1200px) 55vw, 100vw"
+          className="order-first lg:order-none"
         />
       </div>
     </Card>

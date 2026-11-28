@@ -19,12 +19,18 @@ const INITIAL_COUNT = 6;
 
 const CompactCard = ({ project }: { project: Project }) => {
   const content = (
-    <Card className="group h-full p-4 transition-colors duration-300 hover:bg-gray-700/60">
-      <ProjectImage image={project.image} alt={project.title} />
-      <div className="mt-4 flex items-start justify-between gap-3">
+    <Card className="group flex h-full items-center gap-4 rounded-2xl p-3 transition-colors duration-300 hover:bg-gray-700/60 after:rounded-2xl md:block md:rounded-3xl md:p-4 md:after:rounded-3xl">
+      <ProjectImage
+        image={project.image}
+        alt={project.title}
+        className="w-32 shrink-0 rounded-lg md:w-full md:rounded-xl"
+      />
+      <div className="flex min-w-0 flex-1 items-center justify-between gap-3 md:mt-4 md:items-start">
         <div className="min-w-0">
-          <p className="truncate font-semibold">{project.title}</p>
-          <p className="mt-1 text-xs uppercase tracking-widest text-white/40">
+          <p className="line-clamp-2 text-sm font-semibold md:truncate md:text-base">
+            {project.title}
+          </p>
+          <p className="mt-1 text-[10px] uppercase tracking-widest text-white/40 md:text-xs">
             {categoryLabels[project.category]} · {project.year}
           </p>
         </div>
@@ -94,7 +100,7 @@ export const ProjectGrid = () => {
                 setFilter(f);
                 setShowAll(false);
               }}
-              className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold transition-colors duration-300 ${
+              className={`inline-flex shrink-0 items-center gap-2 rounded-full border px-3 py-1.5 text-sm font-semibold md:px-4 md:py-2 transition-colors duration-300 ${
                 active
                   ? "border-transparent bg-white text-gray-950"
                   : "border-white/15 text-white/70 hover:bg-white/10 hover:text-white"
@@ -115,7 +121,7 @@ export const ProjectGrid = () => {
 
       <motion.ul
         layout
-        className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        className="mt-8 grid gap-3 md:grid-cols-2 md:gap-6 lg:grid-cols-3"
       >
         <AnimatePresence mode="popLayout" initial={false}>
           {visible.map((project) => (

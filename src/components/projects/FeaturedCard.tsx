@@ -11,7 +11,7 @@ export const FeaturedCard = ({ project }: { project: Project }) => {
   const comingSoon = project.status === "coming-soon";
 
   return (
-    <Card className="group flex flex-col p-4 md:p-5 transition-colors duration-300 hover:bg-gray-700/50">
+    <Card className="group flex h-full flex-col p-4 md:p-5 transition-colors duration-300 md:hover:bg-gray-700/50">
       <ProjectImage
         image={project.image}
         alt={project.title}

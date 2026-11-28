@@ -35,9 +35,16 @@ export const ProjectsSection = () => {
             subtitle="The projects I'm proudest of, starting with what I'm building now."
           />
           {spotlight && <FeaturedSpotlight project={spotlight} />}
-          <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {featured.map((project) => (
-              <FeaturedCard key={project.title} project={project} />
+          {/* Mobile: sticky stacking cards. Tablet/desktop: grid. */}
+          <div className="mt-10 flex flex-col gap-10 md:mt-6 md:grid md:grid-cols-2 md:gap-6 lg:grid-cols-3">
+            {featured.map((project, i) => (
+              <div
+                key={project.title}
+                className="sticky rounded-3xl shadow-[0_-16px_40px_rgba(0,0,0,0.45)] md:static md:shadow-none"
+                style={{ top: `calc(80px + ${i * 28}px)` }}
+              >
+                <FeaturedCard project={project} />
+              </div>
             ))}
           </div>
         </div>

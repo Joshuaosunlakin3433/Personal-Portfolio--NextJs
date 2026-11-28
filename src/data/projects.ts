@@ -24,6 +24,7 @@ import thinkBoard from "@/assets/images/ThinkBoard - Google Chrome.png";
 import wagmiClinic from "@/assets/images/WAGMI Clinic hero page.png";
 import weatherAppProject from "@/assets/images/weatherAppProject.png";
 import gilrevv from "@/assets/images/gilrevv-homepage.png";
+import brainspark from "@/assets/images/brainspark-homepage.png";
 
 export type ProjectCategory = "fullstack" | "blockchain" | "frontend" | "legacy";
 
@@ -80,7 +81,7 @@ export const projects: Project[] = [
     title: "Brainspark",
     category: "fullstack",
     featured: true,
-    status: "coming-soon",
+    status: "live",
     tech: ["Next.js", "Sanity"],
     description:
       "A learning platform with plain-language video search that jumps straight to the exact second a topic is taught.",
@@ -89,7 +90,8 @@ export const projects: Project[] = [
       { title: "Jumps to the exact timestamp a topic is taught" },
       { title: "Content managed with Sanity CMS" },
     ],
-    link: "",
+    link: "https://brainspark.vercel.app",
+    image: brainspark,
   },
   {
     company: "Experience",

@@ -63,6 +63,7 @@ export const projects: Project[] = [
     spotlight: true,
     featured: true,
     status: "live",
+    tech: ["Next.js", "TypeScript", "Convex", "Clerk", "Sentry", "Web Push", "Tailwind CSS"],
     description:
       "My startup. GilRevv anonymously connects people with someone who has lived through what they're going through, from hard seasons to everyday changes.",
     results: [
@@ -82,7 +83,7 @@ export const projects: Project[] = [
     category: "fullstack",
     featured: true,
     status: "live",
-    tech: ["Next.js", "Sanity"],
+    tech: ["Next.js", "Sanity CMS", "Clerk", "Vercel AI SDK", "Groq", "PostHog", "Tailwind CSS"],
     description:
       "A learning platform with plain-language video search that jumps straight to the exact second a topic is taught.",
     results: [
@@ -143,6 +144,7 @@ export const projects: Project[] = [
     title: "Wagmi Clinic",
     category: "blockchain",
     featured: true,
+    tech: ["Next.js", "Solidity", "wagmi + viem", "BNB Chain", "shadcn/ui"],
     description:
       "AI wallet diagnostics with an on-chain recovery direction and soulbound records.",
     results: [
@@ -159,7 +161,7 @@ export const projects: Project[] = [
     title: "Onetrivia",
     category: "blockchain",
     featured: true,
-    tech: ["OneChain (Sui fork)"],
+    tech: ["Next.js", "Sui Move", "OneChain", "Prisma + PostgreSQL", "Gemini AI"],
     description: "A gameplay-focused Web3 trivia product built for the OneChain hackathon.",
     results: [
       { title: "Built on OneChain (Sui fork) hackathon context" },

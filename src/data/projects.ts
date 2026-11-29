@@ -90,7 +90,7 @@ export const projects: Project[] = [
       { title: "Jumps to the exact timestamp a topic is taught" },
       { title: "Content managed with Sanity CMS" },
     ],
-    link: "https://brainspark.vercel.app",
+    link: "https://brainspark-learn.vercel.app",
     image: brainspark,
   },
   {

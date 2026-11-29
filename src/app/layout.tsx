@@ -11,9 +11,28 @@ const calistoga = Calistoga({
   variable: '--font-calistoga', // This creates a CSS variable for use in Tailwind
 });
 
+const siteUrl = "https://joshuaosunlakin.vercel.app";
+const siteTitle = "Joshua Osunlakin · Fullstack Engineer";
+const siteDescription =
+  "Fullstack engineer with a frontend focus. Founder of GilRevv. Building with TypeScript, React, Next.js, AI and Web3.";
+
 export const metadata: Metadata = {
-  title: "My Portfolio",
-  description: "Created with 💜 by JO",
+  metadataBase: new URL(siteUrl),
+  title: siteTitle,
+  description: siteDescription,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: siteUrl,
+    siteName: "Joshua Osunlakin",
+    title: siteTitle,
+    description: siteDescription,
+  },
+  twitter: {
+    card: "summary",
+    title: siteTitle,
+    description: siteDescription,
+  },
   icons: {
     icon: '/favicon.ico',
     apple: '/apple-touch-icon.png',

@@ -12,7 +12,7 @@ const footerLinks = [
   },
   {
     title: "LinkedIn",
-    href: "https://www.linkedin.com/in/joshua-osunlakin-dvm-775088191/",
+    href: "https://www.linkedin.com/in/joshuaosunlakin",
   },
   {
     title: "Twitter",

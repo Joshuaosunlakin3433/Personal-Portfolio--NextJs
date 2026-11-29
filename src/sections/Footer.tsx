@@ -4,7 +4,7 @@ import Link from "next/link";
 const footerLinks = [
   {
     title: "Resume",
-    href: "/JOSHUA OSUNLAKIN BLOCKCHAIN- RESUME.pdf",
+    href: "/Joshua_Osunlakin_Resume.pdf",
   },
   {
     title: "GitHub",
